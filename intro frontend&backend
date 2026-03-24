@@ -55,3 +55,24 @@
 👉 API = Request pampadam + Response tiskovadam
 👉 Telugu:
 👉 “Data pampadam mariyu result tiskovadam.”
+
+🌐 HTTP (HyperText Transfer Protocol)
+✅ English:
+👉 HTTP is a protocol used to transfer data between client (browser) and server.
+
+✅ Telugu:
+👉 HTTP ante browser mariyu server madhya data transfer cheyadaniki use ayye protocol.
+🔥 Problem with HTTP:
+👉 Data plain text lo pampistundi 😬
+👉 Evaraina middle lo chusthe data kanipistundi (not secure)
+
+🔐 HTTPS (HTTP Secure)
+✅ English:
+👉 HTTPS is a secure version of HTTP that encrypts data during transmission.
+✅ Telugu:
+👉 HTTPS ante HTTP yokka secure version, data ni encryption tho safe ga pampistundi.
+
+🔥 Advantage:
+👉 Data encrypted 🔒
+👉 Hack cheyadam kastam
+👉 Secure communication
